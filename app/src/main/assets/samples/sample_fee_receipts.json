@@ -1,0 +1,113 @@
+[
+  {
+    "lblReceiptNo": 1,
+    "receipt_no": "1",
+    "student_id": "10001",
+    "batch": "2025",
+    "programme": "UG - Computer Engineering",
+    "student_name": "Aarav Verma",
+    "sem_year": "I SEMESTER",
+    "transaction_id": "TXN100001",
+    "transaction_date": "02-09-2025 10:15:00 AM",
+    "fields": {
+      "Particulars": "Amount",
+      "Tuition Fee": "14278.00",
+      "Library Fee": "400.00",
+      "Hostel Fee": "1500.00",
+      "Examination Fee": "1000.00"
+    },
+    "final_value": "17,178.00"
+  },
+  {
+    "lblReceiptNo": 2,
+    "receipt_no": null,
+    "student_id": null,
+    "batch": null,
+    "programme": null,
+    "student_name": null,
+    "sem_year": null,
+    "transaction_id": null,
+    "transaction_date": null,
+    "fields": {
+      "Particulars": "Amount"
+    },
+    "final_value": "0.00"
+  },
+  {
+    "lblReceiptNo": 3,
+    "receipt_no": "3",
+    "student_id": "10003",
+    "batch": "2024",
+    "programme": "PG - Masters",
+    "student_name": "Meera Nair",
+    "sem_year": "III SEMESTER",
+    "transaction_id": "TXN100003",
+    "transaction_date": "05-10-2025 02:30:00 PM",
+    "fields": {
+      "Particulars": "Amount",
+      "Tuition Fee": "17129.00",
+      "Library Fee": "400.00",
+      "Hostel Fee": "1500.00",
+      "Monthly Food Bill": "2549.00",
+      "Examination Fee": "1000.00"
+    },
+    "final_value": "22,578.00"
+  },
+  {
+    "lblReceiptNo": 4,
+    "receipt_no": "4",
+    "student_id": "10004",
+    "batch": "2023",
+    "programme": "Ph.D - Ph.D",
+    "student_name": "Kabir Joshi",
+    "sem_year": "V SEMESTER",
+    "transaction_id": "TXN100004",
+    "transaction_date": "01-10-2025 09:45:00 AM",
+    "fields": {
+      "Particulars": "Amount",
+      "Tuition Fee": "21416.00",
+      "Library Fee": "400.00",
+      "Hostel Fee": "1500.00",
+      "Examination Fee": "1000.00"
+    },
+    "final_value": "24,316.00"
+  },
+  {
+    "lblReceiptNo": 5,
+    "receipt_no": "5",
+    "student_id": "10001",
+    "batch": "2025",
+    "programme": "UG - Computer Engineering",
+    "student_name": "Aarav Verma",
+    "sem_year": "II SEMESTER",
+    "transaction_id": "TXN100005",
+    "transaction_date": "14-01-2026 11:20:00 AM",
+    "fields": {
+      "Particulars": "Amount",
+      "Tuition Fee": "14278.00",
+      "Library Fee": "400.00",
+      "Hostel Fee": "1500.00",
+      "Examination Fee": "1000.00"
+    },
+    "final_value": "17,178.00"
+  },
+  {
+    "lblReceiptNo": 6,
+    "receipt_no": "6",
+    "student_id": "10003",
+    "batch": "2024",
+    "programme": "PG - Masters",
+    "student_name": "Meera Nair",
+    "sem_year": "IV SEMESTER",
+    "transaction_id": "TXN100006",
+    "transaction_date": "18-01-2026 03:45:00 PM",
+    "fields": {
+      "Particulars": "Amount",
+      "Tuition Fee": "17129.00",
+      "Library Fee": "400.00",
+      "Hostel Fee": "1500.00",
+      "Examination Fee": "1000.00"
+    },
+    "final_value": "20,029.00"
+  }
+]

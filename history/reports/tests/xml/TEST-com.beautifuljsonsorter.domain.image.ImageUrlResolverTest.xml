@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.beautifuljsonsorter.domain.image.ImageUrlResolverTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-15T05:49:37" hostname="archlinux" time="0.025">
+  <properties/>
+  <testcase name="blocksCleartextHttpWhenDisabled" classname="com.beautifuljsonsorter.domain.image.ImageUrlResolverTest" time="0.015"/>
+  <testcase name="blocksWhenImagesDisabled" classname="com.beautifuljsonsorter.domain.image.ImageUrlResolverTest" time="0.0"/>
+  <testcase name="overridesBaseUrlAndSupportsTemplateForReceiptsWithoutImageUrl" classname="com.beautifuljsonsorter.domain.image.ImageUrlResolverTest" time="0.008"/>
+  <testcase name="rewritesGithubBlobToRawInDirectMode" classname="com.beautifuljsonsorter.domain.image.ImageUrlResolverTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

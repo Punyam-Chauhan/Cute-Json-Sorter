@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.beautifuljsonsorter.domain.export.DatasetExporterTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-15T05:49:37" hostname="archlinux" time="0.134">
+  <properties/>
+  <testcase name="exportsKeyedMapAndCsvCorrectly" classname="com.beautifuljsonsorter.domain.export.DatasetExporterTest" time="0.134"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

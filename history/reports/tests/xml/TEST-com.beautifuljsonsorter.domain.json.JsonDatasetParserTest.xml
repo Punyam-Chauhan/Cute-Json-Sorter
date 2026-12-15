@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.beautifuljsonsorter.domain.json.JsonDatasetParserTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-15T05:49:37" hostname="archlinux" time="0.03">
+  <properties/>
+  <testcase name="parsesWrappedCollectionAndNdjson" classname="com.beautifuljsonsorter.domain.json.JsonDatasetParserTest" time="0.011"/>
+  <testcase name="parsesKeyedObjectMapAndDetectsEmptySkeletons" classname="com.beautifuljsonsorter.domain.json.JsonDatasetParserTest" time="0.003"/>
+  <testcase name="parsesArrayWithNestedFieldsAndZeroShellReceipts" classname="com.beautifuljsonsorter.domain.json.JsonDatasetParserTest" time="0.015"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

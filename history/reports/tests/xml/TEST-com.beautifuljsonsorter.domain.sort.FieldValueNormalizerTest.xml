@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.beautifuljsonsorter.domain.sort.FieldValueNormalizerTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-15T05:49:37" hostname="archlinux" time="0.014">
+  <properties/>
+  <testcase name="formatsFieldsAndLabelsInConsistentTitleCase" classname="com.beautifuljsonsorter.domain.sort.FieldValueNormalizerTest" time="0.001"/>
+  <testcase name="clubsNoSpaceDotHonorificBareNameAndUserCustomRules" classname="com.beautifuljsonsorter.domain.sort.FieldValueNormalizerTest" time="0.007"/>
+  <testcase name="clubsAdvisorPunctuationVariantsAndDepartmentAbbreviations" classname="com.beautifuljsonsorter.domain.sort.FieldValueNormalizerTest" time="0.006"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

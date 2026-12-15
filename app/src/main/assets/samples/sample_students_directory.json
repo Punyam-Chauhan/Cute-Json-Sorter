@@ -1,0 +1,62 @@
+{
+  "10001": {
+    "full_name": "Aarav Verma",
+    "id_no": "10001",
+    "college": "College of Engineering",
+    "degree_programme": "Undergraduate",
+    "department": "Computer Engineering",
+    "batch": "2025",
+    "year_of_study": "1st Year",
+    "advisor_name": "Dr. Kavita Mehta",
+    "hostel": "North Wing Hall",
+    "room_no": "T-12",
+    "email": "aarav.sample@example.invalid",
+    "mobile_no": "9000000001",
+    "image_url": "https://private-server.example.invalid/images/10001.jpeg"
+  },
+  "10002": {
+    "full_name": null,
+    "id_no": null,
+    "college": null,
+    "degree_programme": null,
+    "department": null,
+    "batch": null,
+    "year_of_study": null,
+    "advisor_name": null,
+    "hostel": null,
+    "room_no": null,
+    "email": null,
+    "mobile_no": null,
+    "image_url": null
+  },
+  "10003": {
+    "full_name": "Meera Nair",
+    "id_no": "10003",
+    "college": "College of Engineering",
+    "degree_programme": "Undergraduate",
+    "department": "Civil Engineering",
+    "batch": "2025",
+    "year_of_study": "1st Year",
+    "advisor_name": "Dr. Rohan Kulkarni",
+    "hostel": "West Garden Hall",
+    "room_no": "24",
+    "email": "meera.sample@example.invalid",
+    "mobile_no": "9000000003",
+    "image_url": "https://private-server.example.invalid/images/10003.jpeg"
+  },
+  "10004": {
+    "full_name": "Kabir Joshi",
+    "id_no": "10004",
+    "college": "College of Engineering",
+    "degree_programme": "Undergraduate",
+    "department": "Electrical Engineering",
+    "batch": "2024",
+    "year_of_study": "2nd Year",
+    "advisor_name": "Dr. Sunita Rao",
+    "hostel": "North Wing Hall",
+    "room_no": "8",
+    "email": "kabir.sample@example.invalid",
+    "mobile_no": "9000000004",
+    "image_url": "https://private-server.example.invalid/images/10004.jpeg"
+  }
+}
